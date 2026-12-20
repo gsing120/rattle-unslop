@@ -1,0 +1,7 @@
+// rattle-unslop verdict core. Contract: contracts/rattle-unslop.md
+#[total]
+fn is_clean(score: i64) -> bool
+    ensures result == (score >= 90)
+{
+    score >= 90
+}
