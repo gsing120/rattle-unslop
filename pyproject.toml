@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "rattle-unslop"
 version = "0.1.0"
-description = "Deterministic anti-slop linter for code, prose, and UI copy, under a Rattle contract"
+description = "Deterministic anti-slop linter for prose, code, UI copy, and UI design, under a Rattle contract"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
